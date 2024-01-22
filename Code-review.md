@@ -16,7 +16,7 @@ Ik heb voor Akiko een paar issues ingeschoten en voornamelijk over de benaming v
 
 https://validator.w3.org/nu/?doc=https%3A%2F%2Fgithub.com%2Flisavanmansom%2Fthe-startup-website-bnr
 
-Bij Lis heb ik een beetje gelijksoortige issues als Akiko ingeschoten. Ook heb ik bij haar een css issue gemaakt waarin ik zei dat ze op alle buttons gebruik zou moeten maken van feedforward. Dit is erg prettig voor de eindgebruiker. Ik vond ook dat Lisa erg mooie Javascript code had en ik zag code die ikzelf nog nooit had gebruikt. 
+Bij Lisa heb ik een beetje gelijksoortige issues als Akiko ingeschoten. Ook heb ik bij haar een css issue gemaakt waarin ik zei dat ze op alle buttons gebruik zou moeten maken van feedforward. Dit is erg prettig voor de eindgebruiker. Ik vond ook dat Lisa erg mooie Javascript code had en ik zag code die ikzelf nog nooit had gebruikt. 
 
 Ik vond dit mooie code, omdat ze meerdere dingen achter elkaar in de haakjes had gezet. Dit zorgt voor een meer semantische code.
 
