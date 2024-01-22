@@ -1,7 +1,7 @@
 ## Uitleg code review
 Ik heb een code review gedaan voor drie medestudenten. Zij hebben dit ook voor mij teruggedaan. Navigeer naar deze pagina: https://github.com/saschavanvliet/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+is%3Aclosed als je wil zien welke exacte issues ik heb opgelost. 
 
-Ik heb allereerst per persoon een validator gebruikt om de html te testen en vervolgens heb ik alles bekeken en heb ik issues ingeschoten. 
+Ik heb allereerst per persoon een validator gebruikt om de html te testen. Vervolgens heb ik alles bekeken en ik heb issues ingeschoten. 
 
 ### Akiko
 > Validator
