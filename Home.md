@@ -5,6 +5,7 @@ Welkom bij 'the-startup-responsive-interactieve-website wiki'! In deze wiki staa
 - [3. Bouwen🪨](https://github.com/saschavanvliet/the-startup-responsive-interactieve-website/wiki/3.-Bouwen%F0%9F%AA%A8)
 - [4. Integreren📲](https://github.com/saschavanvliet/the-startup-responsive-interactieve-website/wiki/4.-Integreren%F0%9F%93%B2)
 - [5. Testen👌](https://github.com/saschavanvliet/the-startup-responsive-interactieve-website/wiki/5.-Testen%F0%9F%91%8C)
+- [Hoe maak ik een goede wiki?](https://github.com/saschavanvliet/the-startup-responsive-interactieve-website/wiki/Hoe-maak-ik-een-goede-wiki%3F)
 
 Deze opdracht is done als:
 
