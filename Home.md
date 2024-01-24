@@ -1,4 +1,4 @@
-Welkom bij 'the-startup-responsive-interactieve-website wiki'! In deze wiki staat beschreven hoe ik een website heb gemaakt voor de opdrachtgever Label A. Ik heb deze site gebouwd aan de hand van 5 verschillende fases in de development-lifecycle. Navigeer in de zijbalk naar de verschillende fases om erachter te komen hoe ik gewerkt heb en bekijk mijn proces.
+Welkom bij 'the-startup-responsive-interactieve-website wiki'! In deze wiki staat beschreven hoe ik een website heb gemaakt voor de opdrachtgever Label A. Ik heb deze site gebouwd aan de hand van vijf verschillende fases in de development-lifecycle. Navigeer in de zijbalk naar de verschillende fases om erachter te komen hoe ik gewerkt heb en bekijk mijn proces.
 
 Deze opdracht is done als:
 
